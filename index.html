@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#1a1a2e">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="css/common.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Pomodoro</h1>
+
+    <div class="mode-selector">
+      <button class="mode-btn active" data-mode="work">Work</button>
+      <button class="mode-btn" data-mode="break">Break</button>
+    </div>
+
+    <div class="timer-display">
+      <svg class="progress-ring" viewBox="0 0 200 200">
+        <circle class="progress-ring-bg" cx="100" cy="100" r="90"/>
+        <circle class="progress-ring-circle" cx="100" cy="100" r="90"/>
+      </svg>
+      <div class="time" id="time">25:00</div>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-secondary" id="resetBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+          <path d="M3 3v5h5"/>
+        </svg>
+      </button>
+      <button class="btn btn-primary" id="startBtn">
+        <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+          <polygon points="5,3 19,12 5,21"/>
+        </svg>
+        <svg class="pause-icon hidden" viewBox="0 0 24 24" fill="currentColor">
+          <rect x="6" y="4" width="4" height="16"/>
+          <rect x="14" y="4" width="4" height="16"/>
+        </svg>
+      </button>
+      <button class="btn btn-secondary" id="skipBtn">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <polygon points="5,4 15,12 5,20"/>
+          <rect x="15" y="4" width="4" height="16"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="session-count">
+      <span id="sessionCount">0</span> sessions completed
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+</body>
+</html>
